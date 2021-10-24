@@ -1,4 +1,3 @@
-# Contributing a map thumbnail
 Most community maps are missing thumbnails.
 If you can, please contribute new thumbnails by following this tutorial.
 
