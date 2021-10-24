@@ -5,10 +5,11 @@ If you can, please contribute new thumbnails by following this tutorial.
     - The map should be easily recognizable in the screenshot
 2. Convert it to a 320x180px png file
 3. [Fork](https://github.com/Narcha/DemoMan/fork) the repository
-4. Add the image to /assets/map_thumbnails in your fork
+4. Add the image to `/assets/map_thumbnails/` in your fork
     - Use the full map name as the file name
 5. Create a pull request to get the new file into the main repository
-6. Delete your fork (optional)
+
+After your pull request is accepted, you can safely delete your fork.
 
 ## Requirements to get your pull request accepted
 - The image has to have the correct name/format/dimensions
