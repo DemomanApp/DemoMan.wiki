@@ -7,7 +7,7 @@ P-REC is not needed, TF2 has built-in commands to automatically record demos of 
 ## Step 1: Create an autoexec file
 If you already have an autoexec file, continue with step 2.
 
-Create a new file `[TF2 install path]/tf/cfg/autoexec.cfg`.
+Create a new file at `[TF2 install path]/tf/cfg/autoexec.cfg`.
 
 This file will contain a list of commands that will be executed automatically every time you start TF2.
 
