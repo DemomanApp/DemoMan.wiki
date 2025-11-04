@@ -2,7 +2,7 @@ DemoMan is able to send commands to TF2 through the [RCON](https://developer.val
 
 ## What commands does DemoMan send?
 DemoMan only sends the following commands to TF2:
-- `echo`: to see if the connection works, DemoMan sends an `echo` command every five seconds. This is used to display the RCON status in the top bar.
+- `echo`: to see if the connection works, DemoMan sends an `echo` command every five seconds. This is used to display the RCON status in the sidebar.
 - `playdemo`: to instruct TF2 to start playing a specific demo
 
 ## How does this work?
