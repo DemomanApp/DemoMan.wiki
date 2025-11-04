@@ -11,7 +11,7 @@ For RCON to work, TF2 needs to be running and started with specific [launch opti
 These tell TF2 to start listening for RCON commands on a certain port, protected by a certain password.
 
 ## How do I set up RCON?
-- In DemoMan, click on the RCON indicator on the top bar.
+- In DemoMan, click on the RCON indicator on the sidebar.
 - Click on "Set up RCON"
 - Copy the launch options
 - In steam, add these to the launch options of TF2 ([how?][^1])
